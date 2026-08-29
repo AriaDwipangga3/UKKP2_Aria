@@ -1,0 +1,291 @@
+/* ===================================================================
+   TEMA "MATCHA" — Aplikasi Pelayanan Pelanggan
+   Palet: cream, matcha, deep matcha, coklat, abu hangat
+   =================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+    --cream: #F6F1E7;
+    --cream-soft: #FBF8F2;
+    --matcha: #6B8E5A;
+    --matcha-deep: #3F5A3D;
+    --matcha-pale: #E4EBDD;
+    --brown: #4A3F35;
+    --brown-soft: #6B5D4F;
+    --gray-warm: #A79C8E;
+    --border-soft: #E3DACB;
+    --radius: 14px;
+    --radius-sm: 8px;
+    --shadow: 0 6px 20px rgba(74, 63, 53, 0.08);
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--brown);
+    font-family: 'Work Sans', sans-serif;
+    font-size: 15.5px;
+}
+
+h1, h2, h3, h4, h5, .brand-font {
+    font-family: 'Fraunces', serif;
+    color: var(--matcha-deep);
+    font-weight: 600;
+}
+
+small, .text-muted {
+    color: var(--gray-warm) !important;
+}
+
+a {
+    color: var(--matcha-deep);
+}
+
+a:hover {
+    color: var(--matcha);
+}
+
+/* ---------- Signature: wave divider (foam/leaf texture) ---------- */
+.wave-divider {
+    height: 12px;
+    width: 100%;
+    background-repeat: repeat-x;
+    background-size: 40px 12px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='12' viewBox='0 0 40 12'%3E%3Cpath d='M0 6 Q10 0 20 6 T40 6' stroke='%236B8E5A' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    border-top-left-radius: var(--radius);
+    border-top-right-radius: var(--radius);
+}
+
+/* ---------- Navbar (halaman publik/user) ---------- */
+.navbar-matcha {
+    background-color: var(--cream-soft);
+    border-bottom: 1px solid var(--border-soft);
+    padding: 0.9rem 0;
+}
+
+.navbar-matcha .navbar-brand {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    color: var(--matcha-deep) !important;
+    letter-spacing: 0.3px;
+}
+
+.navbar-matcha .nav-link {
+    color: var(--brown-soft) !important;
+    font-weight: 500;
+}
+
+.navbar-matcha .nav-link:hover {
+    color: var(--matcha-deep) !important;
+}
+
+/* ---------- Card ---------- */
+.card {
+    background-color: var(--cream-soft);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.card .card-body h5 {
+    font-size: 1.1rem;
+}
+
+/* ---------- Buttons ---------- */
+.btn-primary {
+    background-color: var(--matcha);
+    border-color: var(--matcha);
+    font-weight: 500;
+    border-radius: var(--radius-sm);
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    background-color: var(--matcha-deep);
+    border-color: var(--matcha-deep);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border-color: var(--gray-warm);
+    color: var(--brown-soft);
+    border-radius: var(--radius-sm);
+}
+
+.btn-secondary:hover {
+    background-color: var(--gray-warm);
+    color: white;
+}
+
+.btn-warning {
+    background-color: #C7A76C;
+    border-color: #C7A76C;
+    color: white;
+    border-radius: var(--radius-sm);
+}
+
+.btn-danger {
+    background-color: #B4644A;
+    border-color: #B4644A;
+    border-radius: var(--radius-sm);
+}
+
+/* ---------- Forms ---------- */
+.form-control, .form-select {
+    background-color: var(--cream-soft);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-sm);
+    color: var(--brown);
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--matcha);
+    box-shadow: 0 0 0 0.2rem rgba(107, 142, 90, 0.18);
+    background-color: white;
+}
+
+label {
+    font-weight: 500;
+    color: var(--brown-soft);
+    margin-bottom: 0.3rem;
+}
+
+/* ---------- Auth pages (login/register) ---------- */
+.auth-wrapper {
+    min-height: calc(100vh - 90px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: var(--cream-soft);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.auth-card .auth-body {
+    padding: 2.2rem 2rem;
+}
+
+.auth-card h2 {
+    margin-bottom: 0.2rem;
+}
+
+.auth-subtitle {
+    color: var(--gray-warm);
+    font-size: 0.92rem;
+    margin-bottom: 1.6rem;
+}
+
+/* ---------- Status badges (monospace, seperti label kode) ---------- */
+.status-badge {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    padding: 0.28rem 0.6rem;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+.status-pending, .status-baru { background: #F2E6D0; color: #8A6A2E; }
+.status-diproses, .status-dibaca { background: #DCE8F5; color: #3A6188; }
+.status-selesai, .status-direspon { background: var(--matcha-pale); color: var(--matcha-deep); }
+
+/* ---------- Table ---------- */
+.table {
+    background-color: var(--cream-soft);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.table thead {
+    background-color: var(--matcha-pale);
+    color: var(--matcha-deep);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.table td, .table th {
+    border-color: var(--border-soft);
+    vertical-align: middle;
+}
+
+/* ---------- Alerts ---------- */
+.alert-success {
+    background-color: var(--matcha-pale);
+    border-color: var(--matcha);
+    color: var(--matcha-deep);
+}
+
+.alert-info {
+    background-color: #EDF3E8;
+    border-color: var(--matcha);
+    color: var(--brown);
+    border-radius: var(--radius-sm);
+}
+
+/* ===================================================================
+   ADMIN LAYOUT — sidebar deep matcha
+   =================================================================== */
+
+.admin-shell {
+    display: flex;
+    min-height: 100vh;
+}
+
+.admin-sidebar {
+    width: 240px;
+    background-color: var(--matcha-deep);
+    color: var(--cream-soft);
+    padding: 1.6rem 1.2rem;
+    flex-shrink: 0;
+}
+
+.admin-sidebar .brand-font {
+    color: var(--cream-soft);
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    display: block;
+}
+
+.admin-sidebar .nav-link {
+    color: #D9E5D3;
+    font-weight: 500;
+    padding: 0.6rem 0.8rem;
+    border-radius: var(--radius-sm);
+    margin-bottom: 0.2rem;
+}
+
+.admin-sidebar .nav-link:hover {
+    background-color: rgba(255,255,255,0.08);
+    color: white;
+}
+
+.admin-sidebar .nav-link.active {
+    background-color: var(--matcha);
+    color: white;
+}
+
+.admin-content {
+    flex: 1;
+    padding: 2rem 2.4rem;
+}
+
+.admin-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.8rem;
+}
+
+@media (max-width: 768px) {
+    .admin-shell { flex-direction: column; }
+    .admin-sidebar { width: 100%; }
+}
